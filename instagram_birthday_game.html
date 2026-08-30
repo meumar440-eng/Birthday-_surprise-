@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>🎀 A Little Surprise For You</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(145deg,#ffdce8,#fff7fa);font-family:Arial,sans-serif;color:#552538}
+.wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px}
+.card{width:100%;max-width:420px;min-height:720px;background:#fffafc;border:1px solid #f6cbd9;border-radius:34px;padding:28px 22px;box-shadow:0 20px 60px #8b3b5830;position:relative;overflow:hidden}
+.screen{display:none;min-height:650px;flex-direction:column;align-items:center;justify-content:center;text-align:center}.screen.active{display:flex}
+.ribbon{font-size:70px}.heart{font-size:44px}
+h1{font-size:31px;line-height:1.1;color:#bf3d68;margin:12px 0}
+h2{font-size:24px;color:#b43c65;margin:8px 0 18px}
+p{font-size:16px;line-height:1.65;margin:9px 0}
+.btn{width:100%;border:0;border-radius:19px;padding:15px 12px;margin:7px 0;background:#ffe9f1;color:#8b2e50;font-size:15px;font-weight:700;box-shadow:0 6px 16px #9d456020;cursor:pointer}
+.open{background:#cf4b76;color:#fff;font-size:17px;padding:16px}
+.progress{font-size:12px;opacity:.55;margin-bottom:20px;letter-spacing:1px}
+.divider{width:85%;border:0;border-top:1px solid #f1cad7;margin:18px 0}
+.final{justify-content:flex-start!important;padding-top:28px}.cake{font-size:65px}
+.badge{display:inline-block;background:#fff0f5;border-radius:99px;padding:7px 13px;font-size:12px}
+.small{font-size:13px;opacity:.65}
+</style>
+</head>
+<body>
+<div class="wrap"><main class="card">
+
+<section id="s1" class="screen active" onclick="show(2)">
+ <div class="ribbon">🎀</div>
+ <div class="badge">A LITTLE SURPRISE</div>
+ <h1>FOR YOU… 💗</h1>
+ <div class="heart">💌</div>
+ <p><b>Hey you! 👀❤️</b></p>
+ <p>Tumhare liye kuch special hai…<br>Lekin uske liye tumhe ek chhota sa game khelna hoga. 🤭</p>
+ <button class="btn open">TAP TO OPEN 💌</button>
+ <p class="small">Card par kahin bhi tap karo ✨</p>
+</section>
+
+<section id="s2" class="screen">
+ <div class="progress">QUESTION 1 / 3</div>
+ <h2>💭 Ek sawaal…</h2>
+ <p><b>Ap ko mujh se kitna pyar hai?</b><br>Sai sai jawab dena 🙂</p>
+ <button class="btn" onclick="show(3)">A) Ni hai 💔</button>
+ <button class="btn" onclick="show(3)">B) Thora sa 🤔</button>
+ <button class="btn" onclick="show(3)">C) Ye bht zyada, be-hisaab ❤️❤️<br>Jo lgta ni hai mujhe 😌</button>
+</section>
+
+<section id="s3" class="screen">
+ <div class="progress">QUESTION 2 / 3</div>
+ <h2>👀 Ek aur sawaal…</h2>
+ <p><b>In teen months se zyada mein<br>kitna yaad kiya mujhe???</b></p>
+ <button class="btn" onclick="show(4)">A) Kiya hi ni 🥲</button>
+ <button class="btn" onclick="show(4)">B) Bht zyada kiya yaad 💖</button>
+</section>
+
+<section id="s4" class="screen">
+ <div class="progress">QUESTION 3 / 3</div>
+ <h2>🔐 Last question…</h2>
+ <p>Chlo, tab to ap thi ni to mene wish ni kiya… 😌</p>
+ <p>To ab kar deta hoon…<br><b>Tayyar ho? 💌</b></p>
+ <button class="btn open" onclick="show(5)">YESSS 💗</button>
+</section>
+
+<section id="s5" class="screen final">
+ <div class="cake">🎂✨</div>
+ <h1>HAPPY BIRTHDAYYY! ❤️</h1>
+ <p>I hope tumhara ye special day bohat saari happiness, smiles aur beautiful memories se bhara ho. ✨</p>
+ <p>Allah tumhari har achi wish poori kare, tum hamesha khush raho aur tumhari smile kabhi kam na ho. 🥹❤️</p>
+ <hr class="divider">
+ <h2>🥺 ONE LAST THING…</h2>
+ <p>Ek baat dil se kehni hai…</p>
+ <p>Mujhe tumse thora gussa tha, isliye maine us waqt tumhe wish nahi kiya. 😔<br>Honestly, I'm really sorry. 🥺❤️</p>
+ <p>Mera intention tumhara birthday late wish karke ya tumhe hurt karke tumhara special day kharab karna nahi tha.</p>
+ <p><b>Late ho gaya wish karne mein, lekin tum mere liye hamesha special raho gi. ❤️</b></p>
+ <p>So please…<br><b>Sorry once again 🥺👉👈</b></p>
+ <h2>🎂 HAPPY BIRTHDAY ONCE AGAIN! ❤️✨</h2>
+ <p>Hamesha khush raho.. 💗</p>
+</section>
+
+</main></div>
+<script>
+function show(n){
+ document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));
+ document.getElementById('s'+n).classList.add('active');
+ window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
